@@ -1,0 +1,7 @@
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/ai_chat_sdk.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/edit_cache.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/rebuild_cache.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/list_install_components.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/install.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/install/local.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/build/CMakeFiles/install/strip.dir

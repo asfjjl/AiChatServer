@@ -1,0 +1,158 @@
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[17:17:17][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[17:19:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[17:32:04][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[17:32:19][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[17:38:54][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:236 ]AIChatServer 启动配置:
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:237 ]  服务器地址: 0.0.0.0
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:238 ]  服务器端口: 8088
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:239 ]  日志级别: INFO
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:240 ]  温度值: 0.7
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:241 ]  最大token数: 2048
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:242 ]  Ollama服务器地址: http://localhost:11434
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:243 ]  Ollama模型名称: deepseek-r1:1.5b
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:244 ]  Ollama模型描述: 本地部署deepseek-r1:1.5b模型,专注于文本交流
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:247 ]  API密钥配置:
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:248 ]    deepseek: 已设置
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:249 ]    chatgpt: 已设置
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:250 ]    gemini: 已设置
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:256 ]
+AIChatServer 启动中...
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:260 ]服务器已在后台启动，监听地址: 0.0.0.0:8088
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/main.cpp:261 ]按 Ctrl+C 停止服务器
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:16  ]数据库打开成功: chatDB.db
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Session (session_id TEXT PRIMARY KEY,model_name TEXT NOT NULL,create_time INTEGER NOT NULL,update_time INTEGER NOT NULL)
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:85  ]执行SQL语句成功: CREATE TABLE IF NOT EXISTS Message (message_id TEXT PRIMARY KEY,session_id TEXT NOT NULL,role TEXT NOT NULL,content TEXT NOT NULL,timestamp INTEGER NOT NULL,FOREIGN KEY (session_id) REFERENCES Session(session_id) ON DELETE CASCADE)
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:292 ]查询所有会话id成功: SELECT session_id FROM Session ORDER BY update_time DESC
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DataManager.cpp:308 ]查询所有会话id成功: 0
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:21  ]register provider sucess modelName=deepseek-chat
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:37  ]deepseek-chat provider registered success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:21  ]register provider sucess modelName=gpt-4o-mini
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:44  ]gpt-4o-mini provider registered success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:21  ]register provider sucess modelName=gemini-2.0-flash
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:51  ]gemini-2.0-flash provider registered success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:21  ]register provider sucess modelName=deepseek-r1:1.5b
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:74  ]OllamaLLMProvider deepseek-r1:1.5b registered success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:94  ]Modeldeepseek-chat init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DeepSeekProvider.cpp:29  ]用户未设定deepseek endpoint, 默认使用 https://api.deepseek.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/DeepSeekProvider.cpp:38  ]DeepSeekProvider InitModel success endpoint: https://api.deepseek.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:41  ]init model deepseek-chat success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:151 ]ChatSDK InitApiModelProvider Model deepseek-chat init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:94  ]Modelgpt-4o-mini init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatGPTProvider.cpp:30  ]用户未设定gpt-4o-mini endpoint, 默认使用 https://api.zhizengzeng.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatGPTProvider.cpp:39  ]ChatGPTProvider InitModel success endpoint: https://api.zhizengzeng.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:41  ]init model gpt-4o-mini success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:151 ]ChatSDK InitApiModelProvider Model gpt-4o-mini init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:94  ]Modelgemini-2.0-flash init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/GeminiProvider.cpp:29  ]用户未设定gemini endpoint, 默认使用 https://generativelanguage.googleapis.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/GeminiProvider.cpp:38  ]GeminiProvider InitModel success , endpoint: https://generativelanguage.googleapis.com
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:41  ]init model gemini-2.0-flash success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:151 ]ChatSDK InitApiModelProvider Model gemini-2.0-flash init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:106 ]OllamaLLMProvider deepseek-r1:1.5b init success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/LLMManager.cpp:41  ]init model deepseek-r1:1.5b success
+[18:12:42][ChatServer][info   ] [/home/pc/will/ai-model-acess-tech/AIModelAccessTech/sdk/src/ChatSDK.cpp:187 ]ChatSDK InitOllamaModelProvider Model deepseek-r1:1.5b init success

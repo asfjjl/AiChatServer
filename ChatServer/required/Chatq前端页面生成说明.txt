@@ -1,0 +1,70 @@
+假设你是一个具有十年前端开发经验的资深工程师，请帮我按照如下要求实现一个前端页面。
+我实现了一个智能聊天助手的服务器，服务器地址是 101.43.254.100，端口是 8088。
+服务端代码以及所有接口均进行了严格的测试，没有问题。
+服务器提供以下功能：
+获取所有会话列表
+获取可用模型
+创建新会话
+获取会话历史消息
+发送消息 - 流式响应
+删除会话
+一、接口定义（JSON 格式）
+1. 获取会话列表
+请求 URL：GET /api/sessions返回响应：200 OK响应格式：{"success" : "bool", # 是否成功"message" : "string", # 结果描述"data": [ # 响应数据{"id" : "string", # 会话 id"model" : "string", # 模型名称"created_at" : "int64_t",# 会话创建时间"updated_at" : "int64_t",# 会话更新时间"message_count" : "int", # 对话次数"first_user_message" : "string" # 第一条正文消息}]}
+2. 获取可用模型
+请求 URL：GET /api/models返回响应：200 OK响应格式：{"success" : "bool", # 是否成功"message" : "string", # 结果描述"data": [ # 响应数据{"name" : "string", # 模型名称"desc" : "string" # 模型描述}]}
+3. 创建新会话
+请求 URL：POST /api/session请求参数：{"model" : "string" # 模型名称}
+返回响应：200 OK响应格式{"success" : "bool", # 是否成功"message" : "string", # 结果描述"data": { # 响应数据"session_id" : "string", # 会话 id"model" : "string" # 模型名称}}
+4. 发送消息 - 流式响应
+请求 URL：POST /api/message/async请求参数：{"session_id" : "string", # 会话 id"message" : "string" # 消息内容}
+返回响应：200 OK流式响应，格式如下data: 正文 \n\ndata: 正文 \n\ndata: 正文 \n\ndata: [DONE]
+5. 删除会话
+请求 URL：DELETE /api/session/${session_id}返回响应：200 OK响应格式{"success" : "bool", # 是否成功"message" : "string" # 结果描述}
+6. 获取会话历史
+请求 URL：GET /api/session/${session_id}/history返回响应：200 OK响应格式{"success" : "bool","message" : "string","data": [{"id" : "string","role" : "string","content" : "string","timestamp" : 0,}]}
+二、页面设计要求（类 DeepSeek 网页聊天助手）
+前端页面的 html、JavaScript、css 等代码分开存放
+页面左上角有一个 AIChat 图标，图标之后跟 "AI 聊天助手" 的文本，文本之后紧跟一个按钮，按钮上文本为 "新建对话"，点击按钮之后，会创建新会话。
+页面左侧栏为历史会话列表，每条会话信息展示：
+会话更改时间
+会话第一条消息
+模型名称
+删除会话按钮（文本：...）
+点击删除按钮会删除该会话，同步删除服务器上 session_id 的会话
+网页右侧默认为：
+一个图标
+图标下文本："选择一个历史对话继续，或创建新的对话，开启您的 AI 之旅"
+文本下按钮："新建对话"
+点击按钮会创建新会话
+点击新建对话按钮，弹出无边框窗口：
+内部以网格展示所有支持模型
+模型以单选按钮展示，包含模型描述
+用户必须选择一个模型
+点击确定：创建会话，关闭窗口
+点击取消：不创建，关闭窗口
+会话创建成功后：
+主页 85% 高度为聊天消息显示区域
+左侧展示模型消息
+右侧展示用户消息
+每条消息下方紧跟消息收发时间
+消息显示区域下方为输入框：
+未输入时提示："请输入您的消息... (Enter 发送，Shift+Enter 换行)"
+输入后提示消失
+右侧发送按钮
+按钮下方显示：当前字数 / 最大限制（最大 2000 字）
+页面加载后自动获取会话列表，展示在左侧栏
+点击左上角 / 右下角新建对话：
+先获取模型列表
+用户选择模型
+创建新会话
+加入左侧会话列表
+开启新对话
+流式消息处理：
+服务器返回标准 SSE 格式
+示例：data: 文本数据 \n\n、data: [DONE]
+流式内容按 Markdown 解析
+代码放入代码块，支持语法高亮
+代码支持一键复制
+避免内容过长导致界面变形 / 乱码
+整体页面协调美观，颜色搭配舒适

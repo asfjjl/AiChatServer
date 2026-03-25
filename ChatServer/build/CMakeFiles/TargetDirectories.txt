@@ -1,0 +1,3 @@
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/build/CMakeFiles/AIChatServer.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/build/CMakeFiles/edit_cache.dir
+/home/pc/will/ai-model-acess-tech/AIModelAccessTech/ChatServer/build/CMakeFiles/rebuild_cache.dir

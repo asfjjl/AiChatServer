@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 聊天助手</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+        // 如果主 CDN 加载失败，使用国内镜像源
+        if (typeof marked === 'undefined') {
+            document.write('<script src="https://cdn.bootcdn.net/ajax/libs/marked/9.1.2/marked.min.js"><\/script>');
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/lib/highlight.min.js"></script>
+    <script>
+        // 如果主 CDN 加载失败，使用国内镜像源
+        if (typeof hljs === 'undefined') {
+            document.write('<script src="https://cdn.bootcdn.net/ajax/libs/highlight.js/11.7.0/highlight.min.js"><\/script>');
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/styles/github-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/highlight.js/11.7.0/styles/github-dark.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部导航栏 -->
+        <header class="header">
+            <div class="header-left">
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <i class="fas fa-robot ai-icon"></i>
+                <span class="app-title">AI 聊天助手</span>
+                <button class="new-chat-btn" id="newChatBtn">新建对话</button>
+            </div>
+        </header>
+
+        <!-- 主内容区域 -->
+        <div class="main-content">
+            <!-- 遮罩层（移动端） -->
+            <div class="sidebar-overlay" id="sidebarOverlay"></div>
+            
+            <!-- 左侧会话列表 -->
+            <aside class="sidebar">
+                <div class="session-list" id="sessionList">
+                    <!-- 会话列表将通过JavaScript动态生成 -->
+                </div>
+            </aside>
+
+            <!-- 右侧聊天区域 -->
+            <main class="chat-area">
+                <!-- 默认欢迎界面 -->
+                <div class="welcome-screen" id="welcomeScreen">
+                    <div class="welcome-content">
+                        <i class="fas fa-comments welcome-icon"></i>
+                        <h2>选择一个历史对话继续，或创建新的对话，开启您的 AI 之旅</h2>
+                        <button class="welcome-new-chat-btn" id="welcomeNewChatBtn">新建对话</button>
+                    </div>
+                </div>
+
+                <!-- 聊天界面 -->
+                <div class="chat-interface" id="chatInterface" style="display: none;">
+                    <div class="chat-header">
+                        <button class="chat-new-chat-btn" id="chatNewChatBtn">
+                            <i class="fas fa-plus"></i>
+                            新建对话
+                        </button>
+                    </div>
+                    <div class="messages-container" id="messagesContainer">
+                        <!-- 消息将通过JavaScript动态生成 -->
+                    </div>
+                    
+                    <div class="input-area">
+                        <div class="input-container">
+                            <textarea 
+                                id="messageInput" 
+                                placeholder="请输入您的消息... (点击按钮发送)"
+                                rows="1"
+                            ></textarea>
+                            <button class="send-btn" id="sendBtn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="char-count" id="charCount">0 / 2000</div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- 模型选择模态框 -->
+    <div class="modal-overlay" id="modelModal" style="display: none;">
+        <div class="model-modal">
+            <div class="model-modal-header">
+                <h3>选择模型</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="model-grid" id="modelGrid">
+                <!-- 模型列表将通过JavaScript动态生成 -->
+            </div>
+            <div class="model-modal-footer">
+                <button class="cancel-btn" id="cancelBtn">取消</button>
+                <button class="confirm-btn" id="confirmBtn" disabled>确定</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
